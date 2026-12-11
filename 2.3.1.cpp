@@ -27,7 +27,7 @@ public:
 int Student::count = 0;
 
 int main() {
-    Student s1("RUDRANSH", 1);
+    Student s1("PRAYAG", 1);
     Student s2("AKANSAA", 2);
     Student s3("SOUMYA", 3);
 
